@@ -1,4 +1,4 @@
-# Blade Protocol 1 (BP1)
+# Blade Protocol One (BP1)
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ---
 
-BP1 is a browser-side encrypted website packaging and runtime system. A normal static website is packaged into encrypted `.bp1` objects, stored in a public GitHub repository, decrypted and verified in the user's browser, and served through a browser Service Worker as a virtual website.
+A browser-side encrypted website packaging and runtime protocol that stores encrypted site objects, verifies integrity, and serves decrypted resources through a Service Worker.
 
 Release version: **1.0.0**.
 
@@ -56,8 +56,6 @@ Release version: **1.0.0**.
 - https://bp1-rt-1.neocities.org/ - Unreliable or will not work
 - https://bp1-rt-1.nekoweb.org/
 
-
-
 ## Fast start
 
 1. Deploy `runtime/index.html` and `runtime/bp1-sw.js` together at the root of an HTTPS site.
@@ -87,17 +85,9 @@ A packaged website cannot reliably register its own Service Worker through BP1's
 
 See `docs/` for the complete specification and operating guidance.
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
