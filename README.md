@@ -1,4 +1,4 @@
-# BladeProtocolOne (BP1)
+# BladeProtocolOne
 
 <div align="center">
 
