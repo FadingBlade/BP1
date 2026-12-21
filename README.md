@@ -89,18 +89,6 @@ See `docs/` for the complete specification and operating guidance.
 
 ---
 
----
-
----
-
----
-
-
-
----
-
----
-
 <div align="center">
 
 **FADINGBLADE · SOFTWARE**
