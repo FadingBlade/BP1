@@ -10,7 +10,7 @@
 
 ---
 
-A browser-side encrypted website packaging and runtime protocol that stores encrypted site objects, verifies integrity, and serves decrypted resources through a Service Worker.
+ABlade Protocol One is a browser-side encrypted website packaging and runtime protocol. It encrypts static site resources, verifies their integrity, and serves them through a browser Service Worker.
 
 Release version: **1.0.0**.
 
@@ -84,6 +84,8 @@ BP1 performs decryption, integrity verification, caching, and website execution 
 A packaged website cannot reliably register its own Service Worker through BP1's static virtual-filesystem architecture. Features that require a site-owned Service Worker, such as some PWA offline flows, push notification handling, and Background Sync, are therefore not guaranteed. External network requests continue to follow normal browser CORS rules.
 
 See `docs/` for the complete specification and operating guidance.
+
+---
 
 ---
 
