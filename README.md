@@ -1,4 +1,4 @@
-# Blade Protocol One (BP1)
+# BladeProtocolOne (BP1)
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ---
 
-ABlade Protocol One is a browser-side encrypted website packaging and runtime protocol. It encrypts static site resources, verifies their integrity, and serves them through a browser Service Worker.
+BladeProtocolOne is a browser-side encrypted website packaging and runtime protocol. It encrypts static site resources, verifies their integrity, and serves them through a browser Service Worker.
 
 Release version: **1.0.0**.
 
@@ -93,10 +93,12 @@ See `docs/` for the complete specification and operating guidance.
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
