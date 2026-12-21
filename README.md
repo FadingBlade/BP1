@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BP1) · [Report an issue](https://github.com/FadingBlade/BP1/issues)
-
-</div>
-
----
-
 BP1 is a browser-side encrypted website packaging and runtime system. A normal static website is packaged into encrypted `.bp1` objects, stored in a public GitHub repository, decrypted and verified in the user's browser, and served through a browser Service Worker as a virtual website.
 
 Release version: **1.0.0**.
