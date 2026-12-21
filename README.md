@@ -1,5 +1,15 @@
 # Blade Protocol 1 (BP1)
 
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BP1) · [Report an issue](https://github.com/FadingBlade/BP1/issues)
+
+</div>
+
+---
+
 BP1 is a browser-side encrypted website packaging and runtime system. A normal static website is packaged into encrypted `.bp1` objects, stored in a public GitHub repository, decrypted and verified in the user's browser, and served through a browser Service Worker as a virtual website.
 
 Release version: **1.0.0**.
@@ -76,3 +86,14 @@ BP1 performs decryption, integrity verification, caching, and website execution 
 A packaged website cannot reliably register its own Service Worker through BP1's static virtual-filesystem architecture. Features that require a site-owned Service Worker, such as some PWA offline flows, push notification handling, and Background Sync, are therefore not guaranteed. External network requests continue to follow normal browser CORS rules.
 
 See `docs/` for the complete specification and operating guidance.
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
