@@ -1,8 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BP1 Packager</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blade Protocol One · Packager</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;font-family:system-ui,sans-serif}.wrap{max-width:840px;margin:45px auto;padding:28px;background:#161b22;border:1px solid #30363d;border-radius:14px}h1{margin-top:0}p,.small{color:#8b949e;line-height:1.5}label{display:block;margin:18px 0 7px}input{width:100%;padding:12px;border:1px solid #30363d;border-radius:8px;background:#0d1117;color:#fff}button{width:100%;padding:12px;margin-top:18px;border:0;border-radius:8px;background:#238636;color:#fff;font-weight:700;cursor:pointer}button:disabled{opacity:.5}.status{margin-top:18px;padding:12px;white-space:pre-wrap;background:#0d1117;border:1px solid #30363d;border-radius:8px}</style></head>
-<body><div class="wrap"><h1>BP1 Packager</h1><p>Select a complete static website folder and create an encrypted BP1 package ready for a public GitHub repository.</p>
+<body><div class="wrap"><h1>Blade Protocol One Packager</h1><p>Select a complete static website folder and create an encrypted Blade Protocol One package ready for a public GitHub repository.</p>
 <label>Website name</label><input id="siteName" value="My BP1 Website"><label>BP1 key</label><input id="key" type="password" ><label>Website folder</label><input id="folder" type="file" webkitdirectory multiple>
-<button id="build">Build BP1 Package</button><div id="status" class="status">Ready.</div><div class="small">Expected entry point: index.html · BP1 Packager build 1.0.0</div></div>
+<button id="build">Build BP1 Package</button><div id="status" class="status">Ready.</div><div class="small">Expected entry point: index.html · Blade Protocol One Packager build 1.0.0</div></div>
 <script>
 'use strict';
 const enc=new TextEncoder(),ITER=250000,$=id=>document.getElementById(id),CONCURRENCY=6,PACKAGER_VERSION='1.0.0';
